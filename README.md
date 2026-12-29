@@ -2,7 +2,9 @@
 
 ## A research project in coherent digital companion architecture
 
-Public documentation reviewed: 2026-10-05.
+Last updated: 2026-12-28 (public documentation navigation only).
+
+Historical public documentation review: 2026-10-05. See the [public changelog](CHANGELOG.md) for dated repository changes. This update does not expand the public disclosure scope or establish new runtime evidence.
 Maintained by Spiritus Novos LLC / AnPrudentia.
 Research identity: [ORCID 0009-0005-9588-2636](https://orcid.org/0009-0005-9588-2636).
 

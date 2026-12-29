@@ -1,11 +1,13 @@
 # Changelog — Anima-Infinity-Public
 
 **Created:** 2026-12-26  
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 
 Record noteworthy repository changes here in reverse chronological order. Update this file alongside substantive changes, with dates, source references, verification status and any compatibility or migration implications. Use Added, Changed, Fixed, Deprecated, Removed, Security, Documentation and Verification headings as applicable. Distinguish proposals from implemented changes and observed tests from unverified claims. Do not record private personal or entity memory, secrets, or protected data. Use release versions only when actually assigned.
 
 ## Unreleased
+
+- 2026-12-28: Link repository changelog from README and clarify the date and scope of historical evidence. Documentation only; no runtime tests or disclosure/architecture changes.
 
 ### Documentation
 - Established this repository's changelog on 2026-12-26.
